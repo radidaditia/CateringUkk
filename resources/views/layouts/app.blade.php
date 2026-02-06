@@ -260,16 +260,16 @@
                                         {{ Auth::guard('pelanggan')->user()->name_pelanggan }}
                                     </span>
                                 </button>
-                                
+
                                 <!-- Dropdown Menu untuk Pelanggan -->
                                 <div class="absolute right-0 mt-2 w-48 bg-white rounded-lg shadow-xl border border-gray-200 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
-                                    <a href="{{ route('profile') }}" 
+                                    <a href="{{ route('profile') }}"
                                        class="block px-4 py-3 text-gray-700 hover:bg-gray-50 border-b">
                                         <i class="fas fa-user-circle mr-2"></i>Profil
                                     </a>
                                     <form method="POST" action="{{ route('logout') }}">
                                         @csrf
-                                        <button type="submit" 
+                                        <button type="submit"
                                                 class="block w-full text-left px-4 py-3 text-red-600 hover:bg-gray-50">
                                             <i class="fas fa-sign-out-alt mr-2"></i>Logout
                                         </button>
@@ -305,6 +305,8 @@
                     </div>
                 </div>
             </footer>
+
+
         </div>
     @else
         <div class="flex flex-col min-h-screen">
